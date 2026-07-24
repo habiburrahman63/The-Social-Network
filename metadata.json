@@ -1,0 +1,6 @@
+{
+  "name": "Social Media Platform",
+  "description": "A full-stack, Facebook-inspired social media platform with Auth, News Feed, Friends, Messenger, Stories, Pages, Groups, Marketplace, and an Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
